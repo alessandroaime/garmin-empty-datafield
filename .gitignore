@@ -1,0 +1,9 @@
+bin/
+mir/
+*.prg
+*.iq
+*.der
+*.key
+.DS_Store
+.vscode
+developer_key
